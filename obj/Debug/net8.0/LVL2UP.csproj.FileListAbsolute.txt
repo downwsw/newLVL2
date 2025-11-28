@@ -1,0 +1,14 @@
+/home/nonentity/Рабочий стол/LVL2UP/bin/Debug/net8.0/LVL2UP
+/home/nonentity/Рабочий стол/LVL2UP/bin/Debug/net8.0/LVL2UP.deps.json
+/home/nonentity/Рабочий стол/LVL2UP/bin/Debug/net8.0/LVL2UP.runtimeconfig.json
+/home/nonentity/Рабочий стол/LVL2UP/bin/Debug/net8.0/LVL2UP.dll
+/home/nonentity/Рабочий стол/LVL2UP/bin/Debug/net8.0/LVL2UP.pdb
+/home/nonentity/Рабочий стол/LVL2UP/obj/Debug/net8.0/LVL2UP.GeneratedMSBuildEditorConfig.editorconfig
+/home/nonentity/Рабочий стол/LVL2UP/obj/Debug/net8.0/LVL2UP.AssemblyInfoInputs.cache
+/home/nonentity/Рабочий стол/LVL2UP/obj/Debug/net8.0/LVL2UP.AssemblyInfo.cs
+/home/nonentity/Рабочий стол/LVL2UP/obj/Debug/net8.0/LVL2UP.csproj.CoreCompileInputs.cache
+/home/nonentity/Рабочий стол/LVL2UP/obj/Debug/net8.0/LVL2UP.dll
+/home/nonentity/Рабочий стол/LVL2UP/obj/Debug/net8.0/refint/LVL2UP.dll
+/home/nonentity/Рабочий стол/LVL2UP/obj/Debug/net8.0/LVL2UP.pdb
+/home/nonentity/Рабочий стол/LVL2UP/obj/Debug/net8.0/LVL2UP.genruntimeconfig.cache
+/home/nonentity/Рабочий стол/LVL2UP/obj/Debug/net8.0/ref/LVL2UP.dll
